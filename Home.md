@@ -24,7 +24,7 @@
 
 <div>
   <p align="center">
-    <a href="https://github.com/ChrizDuma/scissorAPI/README.md"><strong>How the App Works »</strong></a>
+    <a href="https://github.com/ChrizDuma/scissorAPI/wiki/How-it-Works"><strong>How the App Works »</strong></a>
     <br />
     <br />
     <a href="https://scissor-api-lyit.onrender.com/">Live Site</a>

@@ -38,3 +38,15 @@
   </ol>
   <p align="right"><a href="#readme-top">back to top</a></p>
 </details>
+
+---
+### Built With:
+
+![Python][python]
+![Flask][flask]
+![PostgresQL][postgresql]
+![SQLite][sqlite]
+
+<p align="right"><a href="#readme-top">back to top</a></p>
+
+---
